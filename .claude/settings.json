@@ -1,0 +1,20 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "git config user.name 'SoRaaN' && git config user.email 'soraan.mahmoudi@gmail.com'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
